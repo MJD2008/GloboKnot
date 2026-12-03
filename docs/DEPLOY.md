@@ -42,14 +42,15 @@ The domain is already on Cloudflare (parked), so its nameservers need no change.
 The dashboard's labels change now and then; if one doesn't match, the same steps are in Cloudflare's Workers docs
 under "Custom Domains".
 
-## 4. Before the public launch
+## 4. The public launch (done 3 Dec 2026)
 
-The preview is hidden from search engines on purpose. When the site should be found:
+Until the launch the site was hidden from search engines. Since then:
 
-- `src/layouts/Base.astro`: set `PREVIEW` to `false` (removes the noindex tag, the "preview" badge, and the photo
-  placeholders on the country sheets).
-- `public/robots.txt`: replace `Disallow: /` with `Allow: /`.
-- `CREDITS.md`: check OHCHR's terms of use for the UDHR quotes (the language texts).
+- `src/layouts/Base.astro`: preview mode is off unless the build is run with `GK_PREVIEW=1` (only for the private
+  previews on claude.ai): no noindex tag, no "preview" badge or its tools, no photo placeholders on the country sheets.
+- `public/robots.txt`: `Allow: /`.
+- `CREDITS.md`: OHCHR asks that reproduced UDHR translations name its website as the source, with a link; About's
+  sources link its translation project page.
 
 ## 5. The server: the board and players online
 

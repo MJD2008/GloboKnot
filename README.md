@@ -192,7 +192,7 @@ npm run build     # the finished site in dist/
 
 ```
 src/pages/index.astro     the quiz page: start screen, question card, results
-src/layouts/Base.astro    page frame: header, fonts, PREVIEW switch (noindex and badge)
+src/layouts/Base.astro    page frame: header, fonts, preview mode (GK_PREVIEW=1: noindex, badge and its tools)
 src/styles/global.css     all styles; colours are tokens with light and dark values (blue and orange presets)
 src/scripts/app.ts        the quiz screens, keys and timing
 src/scripts/menu.ts       the configuration: level, answers, what, where, how many

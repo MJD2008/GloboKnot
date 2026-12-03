@@ -5,8 +5,10 @@ import '../styles/global.css';
 
 interface Props { title: string; description: string }
 const { title, description } = Astro.props;
-// Preview: the site is online but hidden from search engines until the public launch.
-const PREVIEW = true;
+// Preview mode, for the private previews on claude.ai only (built with GK_PREVIEW=1, then make-preview): the "preview"
+// badge with its tools to unlock rewards by hand, the photo placeholders on the country sheets, and a noindex tag. Off
+// on the live site since the public launch (James, 3 Dec 2026: "alright let's release it").
+const PREVIEW = process.env.GK_PREVIEW === '1';
 ---
 <!doctype html>
 <html lang="en" data-preview={PREVIEW ? '' : undefined}>
